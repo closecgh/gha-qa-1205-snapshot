@@ -1,0 +1,1 @@
+{"name":"pages-qa-fixture","private":true,"scripts":{"build":"sh verify.sh"},"devDependencies":{"vite":"5.4.0"}}
