@@ -8,5 +8,5 @@ case "$version" in
   *) exit 1 ;;
 esac
 grep -F "fixture-$version" index.html >/dev/null
-test "$(cat full-proof.txt)" = "renamed-repo"
-printf 'GHA_FULL_20261207_renamed-repo_%s_OK\n' "$version"
+test "$(cat full-proof.txt)" = "surviving-main"
+printf 'GHA_FULL_20261207_surviving-main_%s_OK\n' "$version"
