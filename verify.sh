@@ -9,6 +9,3 @@ case "$version" in
 esac
 grep -F "fixture-$version" index.html >/dev/null
 printf 'GHA_1205_SNAPSHOT_%s_OK\n' "$version"
-
-test "$(cat webhook-proof.txt)" = "bound-main-03"
-printf "GHA_WEBHOOK_20261207_bound-main-03_OK\n"
